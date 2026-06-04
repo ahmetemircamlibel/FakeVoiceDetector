@@ -1,0 +1,25 @@
+# Python ve Derleme Dosyaları
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Sanal Ortam (Virtual Environment)
+venv/
+env/
+.env
+
+# Eğitilmiş Model Ağırlıkları (GitHub'a çok büyük gelebilir)
+checkpoints/
+
+# Veri Setleri (Büyük ses dosyalarını yüklememek için)
+data/
+
+# IDE ve İşletim Sistemi Dosyaları
+.vscode/
+.idea/
+.DS_Store
+*.swp
+
+# Çıktılar (Gerekirse bu kısımları silebilirsiniz)
+*.docx
+*.png
